@@ -2,6 +2,151 @@ export const CATS = ["Candle Patterns", "Basics", "Market Gyaan"];
 
 export const SEED_POSTS = [
   {
+    id: "p33",
+    slug: "sebi-new-fo-trading-rules-cas-vwap-expiry-december-2026",
+    title: "F&O ट्रेडर्स के लिए 7 दिसंबर से बड़ा बदलाव! SEBI के नए Closing Auction Rules, VWAP और Expiry Timing को समझें",
+    category: "Market Gyaan",
+    tags: ["sebi", "f&o trading", "cas 2.0", "vwap", "index options", "stock derivatives", "expiry day", "trading rules", "nse", "share market education"],
+    excerpt: "7 दिसंबर 2026 से SEBI के नए Closing Auction Session और F&O settlement नियम लागू होंगे। जानिए Index और Stock Derivatives की नई expiry timing, VWAP settlement और traders को किन बातों का ध्यान रखना चाहिए।",
+    content: `ताज़ा ट्रेडिंग अपडेट | जानकारी की स्थिति: 6 दिसंबर 2026
+
+भारतीय शेयर बाजार में Futures & Options (F&O) की trading करने वालों के लिए सोमवार, 7 दिसंबर 2026 से एक महत्वपूर्ण बदलाव लागू होने जा रहा है। SEBI ने Closing Auction Session (CAS), derivatives के trading cut-off और expiry settlement calculation में बदलाव किए हैं।
+
+इन नियमों का असर खास तौर पर expiry day पर Index Options, Index Futures और Stock Derivatives में काम करने वाले traders की timing और position-management पर पड़ेगा। इस लेख में नए नियमों को आसान हिंदी में समझते हैं।
+
+## SEBI ने नियम क्यों बदले?
+
+पहले eligible cash-market stocks में नियमित कारोबार 3:15 बजे समाप्त होता था और उसके बाद Closing Auction Session चलता था। Derivatives के expiry settlement की गणना closing-auction price से जुड़ी हुई थी।
+
+कुछ expiry दिनों में auction के दौरान कम समय में बड़े orders आने से किसी शेयर के closing price में तेज बदलाव हो सकता था। इससे संबंधित F&O contract का settlement प्रभावित हो सकता था; उदाहरण के लिए, कोई option जो auction से पहले Out-of-the-Money था, अंतिम closing price के कारण In-the-Money हो सकता था।
+
+SEBI ने इसी तरह के settlement-related price distortions को कम करने और closing price की बेहतर price discovery के लिए framework की समीक्षा की। 15 अक्टूबर 2026 के circular में नया CAS timing और derivatives settlement method तय किया गया। मुख्य बदलाव 7 दिसंबर 2026 से लागू होंगे।
+
+## नया Closing Auction Session (CAS) क्या है?
+
+CAS यानी Closing Auction Session, नियमित Continuous Trading Session के बाद होने वाला एक call-auction चरण है। इसमें eligible securities का closing price demand और supply के आधार पर equilibrium price mechanism से तय किया जाता है।
+
+यह हर शेयर पर लागू नहीं है। NSE के अनुसार CAS उन securities पर लागू होता है जिन पर किसी भी exchange में derivatives contracts उपलब्ध हैं।
+
+## 7 दिसंबर से नया CAS समय-सारणी
+
+CAS कुल 10 मिनट का होगा। अंतिम order-entry phase का समय निश्चित 3:40 पर ही समाप्त हो, यह जरूरी नहीं; system इसे 3:38 PM से 3:40 PM के बीच randomly बंद कर सकता है। CAS में नए Stop-Loss और Iceberg orders की अनुमति नहीं होगी।
+
+| समय | क्या होगा? | Trader के लिए अर्थ |
+|---|---|---|
+| 3:30–3:31 PM | Reference price की गणना और CTS से CAS में transition | Auction के लिए reference level तय होगा |
+| 3:31–3:36 PM | Limit और Market दोनों प्रकार के orders की entry, modification और cancellation | दोनों order types उपलब्ध रहेंगे |
+| 3:36 PM से random close तक | केवल Limit orders की entry/modification/cancellation; Market orders में modification/cancellation नहीं | CAS 3:38 से 3:40 के बीच system द्वारा बंद हो सकता है |
+| 3:50–4:00 PM | Cash-market post-close session | Trades final closing price पर होंगे |
+
+## F&O Trading Timing में सबसे महत्वपूर्ण बदलाव
+
+नए नियमों में Index Derivatives और Stock Derivatives के cut-off को अलग-अलग समझना जरूरी है। सभी F&O contracts का expiry-day trading end एक ही समय पर नहीं होगा।
+
+| Contract | सामान्य कारोबारी दिन | Expiry day |
+|---|---|---|
+| Index Futures & Options | 3:45 PM तक | Expiring contract 3:30 PM पर बंद |
+| Stock Futures & Options | 3:45 PM तक | 3:45 PM तक trading जारी |
+
+इसलिए expiry day पर Index Options में 3:45 PM तक trading उपलब्ध रहने की धारणा गलत हो सकती है। Expiring index derivatives 3:30 PM पर रुकेंगे। इसके विपरीत Stock Derivatives expiry day पर भी 3:45 PM तक खुले रहेंगे।
+
+## Settlement Price अब कैसे तय होगा?
+
+यह बदलाव इस पूरे framework का सबसे महत्वपूर्ण हिस्सा है। Expiring derivatives का settlement अब Closing Auction Session से बने अंतिम cash-market closing price पर आधारित नहीं होगा।
+
+### Index Derivatives का Settlement
+
+Expiry day पर expiring index derivatives का settlement price underlying index की उस value से तय होगा जिसे equity cash segment के Continuous Trading Session के अंतिम 30 मिनट, यानी 3:00 PM से 3:30 PM के दौरान constituent securities के VWAP के आधार पर calculate किया जाएगा।
+
+Exchange इस अवधि में indicative underlying index value को real time में calculate करके market participants तक पहुंचाएगा।
+
+### Stock Derivatives का Settlement
+
+Expiring stock derivatives का settlement price underlying stock के उस VWAP के आधार पर तय होगा जो cash segment के अंतिम 30 मिनट (3:00 PM से 3:30 PM) में सभी Stock Exchanges पर हुए कारोबार से निकाला जाएगा। संबंधित exchanges clearing corporations को VWAP और traded quantity उपलब्ध कराएंगे।
+
+**ध्यान दें:** Index Derivatives के लिए यह केवल किसी एक index quote का साधारण VWAP नहीं है। SEBI circular में constituent securities के VWAP से underlying index value निकालने की प्रक्रिया बताई गई है।
+
+## Traders को कौन-सी गलतफहमियां नहीं रखनी चाहिए?
+
+- यह न मानें कि सभी F&O contracts expiry day पर 3:45 PM तक चलेंगे। Expiring Index Derivatives 3:30 PM पर रुकेंगे।
+- CAS का closing price और expiring derivatives का settlement price एक ही होना जरूरी नहीं।
+- CAS हर listed share पर लागू नहीं है; यह derivatives-eligible securities पर लागू होता है।
+- CAS के अंतिम phase में Market orders की सुविधा पहले phase जैसी नहीं रहेगी; 3:36 PM के बाद केवल Limit orders की entry/modification/cancellation की अनुमति होगी।
+- CAS में नए Stop-Loss और Iceberg orders नहीं डाले जा सकेंगे।
+
+## 8 फरवरी 2027 वाला अलग बदलाव भी समझें
+
+SEBI circular में सभी बदलाव एक ही तारीख से लागू नहीं किए गए हैं। नए CAS timings, derivatives trading cut-offs और settlement-method changes 7 दिसंबर 2026 से लागू होंगे।
+
+लेकिन Continuous Trading Session के अंत में बचे unexecuted Limit और Iceberg orders को CAS में carry-forward करने से जुड़े कुछ बदलाव 8 फरवरी 2027 से लागू होंगे।
+
+## सोमवार से पहले F&O Traders क्या जांचें?
+
+1. अपने Broker की नई CAS और F&O timing notice पढ़ें।
+2. Expiry date पर देखें कि आपका contract Index Derivative है या Stock Derivative।
+3. Expiring Index Derivatives के लिए 3:30 PM cut-off याद रखें।
+4. Settlement calculation और CAS closing price के अंतर को समझें।
+5. CAS के अंतिम चरण में order-type restrictions का ध्यान रखें।
+6. Exchange के circular और broker terminal में दिए गए contract-specific details को cross-check करें।
+
+## हाल के बाजार माहौल में यह बदलाव क्यों ध्यान देने योग्य है?
+
+4 दिसंबर 2026 को Nifty 50 25,698.90 पर बंद हुआ, जो उस दिन 0.20% ऊपर था। Zerodha की 5 दिसंबर की weekly market review के मुताबिक सप्ताह के दौरान index में उतार-चढ़ाव रहा और RBI की 50 basis-point repo-rate बढ़ोतरी के बाद भी शुक्रवार को Nifty संभलकर बंद हुआ।
+
+ऐसे माहौल में expiry-day cut-off और settlement methodology को समझना F&O market participants के लिए खास तौर पर महत्वपूर्ण है। यह बाजार-संदर्भ है, नए CAS नियमों का कारण नहीं।
+
+## Real HD Market Chart — Nifty 50 Daily OHLC (30 Nov – 4 Dec 2026)
+
+![Nifty 50 के 30 नवंबर से 4 दिसंबर 2026 तक के Daily OHLC Candlesticks](/nifty50-candlestick-30-nov-4-dec-2026.png)
+
+**Chart note:** यह Nifty 50 के 30 नवंबर से 4 दिसंबर 2026 तक के प्रकाशित दैनिक Open, High, Low और Close आंकड़ों से तैयार किया गया वास्तविक OHLC candlestick chart है। इसमें काल्पनिक candles या unverified volume bars नहीं जोड़े गए हैं। यह हालिया बाजार-संदर्भ दिखाता है; SEBI के CAS नियमों का diagram नहीं है।
+
+## निष्कर्ष: F&O Traders के लिए Timing और Settlement दोनों समझना जरूरी
+
+7 दिसंबर 2026 से लागू होने वाला SEBI का revised CAS framework सिर्फ closing time में बदलाव नहीं है। यह cash-market closing auction, F&O expiry cut-off और settlement price calculation को अलग-अलग तरीके से व्यवस्थित करता है।
+
+सबसे जरूरी बात यह है कि Expiring Index Derivatives 3:30 PM पर बंद होंगे, Stock Derivatives 3:45 PM तक चलेंगे और expiring derivatives का settlement अंतिम 30 मिनट के underlying cash-market VWAP methodology पर आधारित होगा।
+
+F&O में काम करने वाले हर participant को इन नियमों को पहले समझना चाहिए और अपने broker/exchange के latest operational instructions से मिलान करना चाहिए।
+
+**मुख्य स्रोत:** SEBI Circular (15 Oct 2026), NSE FAQ — CAS 2.0 (updated 6 Nov 2026), Moneycontrol (4 Dec 2026), Economic Times CFO/IANS (5 Dec 2026), NSE Circular NSE/SURV/77779 (4 Dec 2026)।
+
+**Disclaimer:** यह लेख केवल सामान्य शिक्षा और जानकारी के उद्देश्य से है। यह निवेश, ट्रेडिंग, किसी विशेष strategy या किसी contract को खरीदने/बेचने की सलाह नहीं है। F&O में substantial loss का जोखिम होता है। किसी भी position से पहले अपने broker और exchange के आधिकारिक operational notices तथा contract specifications की पुष्टि करें।
+
+## आगे पढ़ें
+
+- [VWAP Indicator क्या है और कैसे काम करता है](/post/vwap-indicator-kya-hai-hindi)
+- [Nifty नवंबर 2026 की सबसे बड़ी मासिक तेजी](/post/nifty-november-2026-rally-gdp-fii-rbi-analysis)
+- [Volume Analysis: Price के पीछे की ताकत](/post/stock-market-volume-analysis-hindi)
+
+## अक्सर पूछे जाने वाले सवाल
+
+**1. SEBI के नए CAS नियम कब से लागू होंगे?**
+मुख्य timing और settlement changes 7 दिसंबर 2026 से लागू होंगे।
+
+**2. CAS का नया समय क्या है?**
+3:30 PM से 3:40 PM तक, कुल 10 मिनट।
+
+**3. Expiring Index Options किस समय बंद होंगे?**
+Expiry day पर 3:30 PM पर।
+
+**4. Stock Derivatives expiry day पर कब तक trade होंगे?**
+3:45 PM तक।
+
+**5. Expiring Index Derivatives का settlement कैसे निकलेगा?**
+Underlying index value को constituent shares के अंतिम 30 मिनट (3:00–3:30 PM) के VWAP से calculate किया जाएगा।
+
+**6. क्या CAS सभी shares पर लागू होगा?**
+नहीं, NSE FAQ के अनुसार उन securities पर लागू होगा जिन पर किसी भी exchange में derivatives contracts उपलब्ध हैं।
+
+**7. Unexecuted limit/iceberg order transition changes कब लागू होंगे?**
+8 फरवरी 2027 से।`,
+    author: "HoshiyarStock",
+    date: "2026-12-06",
+    readTime: 10,
+    cover: "/sebi-new-fo-trading-rules-thumbnail.jpg",
+  },
+  {
     id: "p32",
     slug: "nifty-november-2026-rally-gdp-fii-rbi-analysis",
     title: "नवंबर में Nifty 13.44% उछला: छह साल की सबसे बड़ी मासिक तेजी के पीछे क्या रहा?",
