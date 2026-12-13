@@ -2,6 +2,161 @@ export const CATS = ["Candle Patterns", "Basics", "Market Gyaan"];
 
 export const SEED_POSTS = [
   {
+    id: "p35",
+    slug: "india-cpi-wpi-inflation-november-2026-nifty-market-impact",
+    title: "14 दिसंबर को आएगा CPI-WPI डेटा: महंगाई के ये आंकड़े Nifty और शेयर बाजार के लिए क्यों अहम?",
+    category: "Market Gyaan",
+    tags: ["cpi", "wpi", "inflation", "nifty 50", "rbi", "indian economy", "food inflation", "stock market analysis", "market news", "trading education"],
+    excerpt: "नवंबर 2026 का CPI और WPI डेटा 14 दिसंबर को जारी होगा। अक्टूबर में Retail Inflation 6.09%, Food Inflation 8.94% और WPI Inflation 12.29% रही। जानिए नए आंकड़ों से Nifty, RBI की rate outlook और अलग-अलग सेक्टरों पर क्या संभावित असर पड़ सकता है।",
+    content: `Special Market & Trading Analysis | लेख की स्थिति: 13 दिसंबर 2026
+
+भारतीय शेयर बाजार के लिए सोमवार, 14 दिसंबर 2026 एक महत्वपूर्ण डेटा-डे रहने वाला है। सरकार नवंबर महीने के Retail Inflation यानी CPI और Wholesale Inflation यानी WPI के आंकड़े जारी करने वाली है।
+
+इन आंकड़ों से पता चलेगा कि आम उपभोक्ताओं के लिए कीमतों का दबाव बढ़ा है या कम हुआ है, और कंपनियों के input costs किस दिशा में जा रहे हैं। बाजार इन संकेतों को RBI की भविष्य की ब्याज-दर नीति, बॉन्ड यील्ड और अलग-अलग सेक्टरों की कमाई की संभावनाओं के साथ जोड़कर देख सकता है।
+
+**महत्वपूर्ण नोट:** यह लेख 13 दिसंबर 2026 को उपलब्ध आधिकारिक आंकड़ों के आधार पर लिखा गया है। नवंबर 2026 के CPI और WPI नतीजे अभी जारी नहीं हुए हैं। इसलिए इस लेख में अक्टूबर तक के वास्तविक आंकड़े, 14 दिसंबर की आधिकारिक रिलीज तारीख और संभावित प्रभाव समझाए गए हैं—नवंबर के आंकड़े का कोई अनुमानित परिणाम वास्तविक तथ्य की तरह नहीं लिखा गया है।
+
+## 14 दिसंबर को कौन-से आंकड़े जारी होंगे?
+
+MoSPI (Ministry of Statistics and Programme Implementation) के आधिकारिक October CPI प्रेस रिलीज में बताया गया था कि November 2026 का CPI डेटा सोमवार, 14 दिसंबर 2026 को जारी किया जाएगा।
+
+Ministry of Commerce & Industry के Office of Economic Adviser ने भी अपने October WPI प्रेस रिलीज में November 2026 के WPI, Output PPI और Trial Input PPI की रिलीज तारीख 14 दिसंबर बताई थी।
+
+इसलिए सोमवार को निवेशक और ट्रेडर्स दो अलग लेकिन एक-दूसरे से जुड़े संकेत देखेंगे: CPI बताएगा कि उपभोक्ता स्तर पर कीमतें कितनी बढ़ीं, जबकि WPI बताएगा कि थोक और उत्पादक स्तर पर कीमतों का दबाव कितना रहा।
+
+## अभी तक के ताजा CPI आंकड़े क्या कहते हैं?
+
+13 दिसंबर तक उपलब्ध नवीनतम आधिकारिक CPI डेटा अक्टूबर 2026 का है। MoSPI के अनुसार अक्टूबर में भारत की Combined Retail Inflation 6.09% रही, जबकि सितंबर में यह 5.54% थी। यानी महंगाई दर महीने-दर-महीने के आधार पर नहीं, बल्कि YoY तुलना में 0.55 percentage point बढ़ी। अक्टूबर का आंकड़ा provisional था।
+
+Food Inflation भी महत्वपूर्ण रही। अक्टूबर में Consumer Food Price Index आधारित महंगाई 8.94% थी, जबकि सितंबर में 7.74% थी। ग्रामीण CPI inflation 6.63% और शहरी CPI inflation 5.41% दर्ज हुई। इससे पता चलता है कि अक्टूबर में ग्रामीण महंगाई शहरी महंगाई से अधिक थी।
+
+## WPI में दबाव CPI से अलग तस्वीर दिखा रहा है
+
+Ministry of Commerce & Industry की 16 नवंबर 2026 की आधिकारिक रिलीज के अनुसार October 2026 WPI inflation 12.29% रही, जबकि September में यह 11.39% थी।
+
+अक्टूबर में Primary Articles की महंगाई 9.24%, Fuel & Power की 32.84% और Manufactured Products की 9.54% रही।
+
+WPI Food Index की महंगाई अक्टूबर में 8.58% रही, जो सितंबर के 8.66% से थोड़ी कम थी। लेकिन Fuel & Power की महंगाई 32.84% तक पहुंची। इसका मतलब है कि थोक स्तर पर ऊर्जा और कुछ input categories में लागत का दबाव महत्वपूर्ण बना हुआ था। WPI के अक्टूबर आंकड़े provisional थे।
+
+## CPI और WPI में क्या अंतर है?
+
+| बिंदु | CPI | WPI |
+|---|---|---|
+| पूरा नाम | Consumer Price Index | Wholesale Price Index |
+| क्या मापता है? | उपभोक्ता द्वारा खरीदी जाने वाली वस्तुओं और सेवाओं की कीमतों में बदलाव | थोक/उत्पादक स्तर पर वस्तुओं की कीमतों में बदलाव |
+| किसके लिए उपयोगी? | घर-परिवार की महंगाई और RBI के inflation assessment के लिए | कंपनियों की input cost और wholesale price trends समझने के लिए |
+| मुख्य ध्यान | खाद्य पदार्थ, आवास, परिवहन और सेवाएं | Primary articles, Fuel & Power और Manufactured Products |
+
+**ध्यान दें:** CPI और WPI की baskets, weights और base years अलग हैं। इसलिए दोनों के inflation प्रतिशत को सीधे एक-दूसरे के बराबर मानना सही नहीं है। दोनों अलग प्रकार के price pressure दिखाते हैं और साथ में पढ़ने पर बेहतर तस्वीर मिल सकती है।
+
+## महंगाई के आंकड़ों से शेयर बाजार को क्या फर्क पड़ता है?
+
+बाजार सिर्फ यह नहीं देखता कि महंगाई कितनी है; वह यह भी देखता है कि नया आंकड़ा पहले से बनी उम्मीदों से कितना अलग है।
+
+अगर CPI उम्मीद से कम आता है, तो कुछ निवेशक इसे household inflation pressure में राहत के रूप में देख सकते हैं। इससे RBI की future rate policy को लेकर अनुमान बदल सकते हैं। लेकिन बाजार की प्रतिक्रिया bond yields, रुपये, global markets और कंपनियों के नतीजों पर भी निर्भर करेगी।
+
+अगर CPI ऊंचा या sticky रहता है, तो ब्याज दरों में कटौती की गुंजाइश को लेकर बाजार अधिक सावधान हो सकता है। इससे banks, housing finance, real estate और rate-sensitive businesses की valuation पर असर पड़ सकता है। यह एक संभावित transmission channel है, किसी खास शेयर में निश्चित तेजी या गिरावट का दावा नहीं।
+
+## अलग-अलग सेक्टर पर संभावित असर कैसे समझें?
+
+### Banking और Financial Services
+
+महंगाई और RBI की ब्याज-दर दिशा से lending rates, deposit costs, bond yields और credit demand प्रभावित हो सकते हैं। Banks पर असर इस बात पर निर्भर करता है कि lending और funding cost किस गति से बदलती है।
+
+### Auto और Consumer Durables
+
+अगर महंगाई के कारण household budget पर दबाव बढ़ता है, तो discretionary purchases प्रभावित हो सकती हैं। दूसरी ओर कम महंगाई और बेहतर purchasing power इन क्षेत्रों के लिए सहायक हो सकती है।
+
+### FMCG और Food Businesses
+
+खाद्य और अन्य input costs बढ़ने पर कंपनियों के margins पर दबाव आ सकता है, खासकर जब वे बढ़ी लागत को ग्राहकों तक तुरंत pass on न कर सकें। हर कंपनी की pricing power और product mix अलग होता है।
+
+### Manufacturing, Chemicals और Energy
+
+WPI में Fuel & Power, Metals, Chemicals और अन्य input prices की दिशा manufacturing costs के लिए महत्वपूर्ण है। WPI में बढ़ोतरी का असर हर कंपनी पर समान नहीं होगा; raw material dependence, inventory और contract pricing भी मायने रखते हैं।
+
+## सोमवार के CPI-WPI डेटा को तीन परिस्थितियों में कैसे पढ़ें?
+
+**Scenario 1 — CPI और WPI दोनों में नरमी:** इसे price pressure कम होने का संकेत माना जा सकता है। फिर भी बाजार की प्रतिक्रिया इस बात पर निर्भर करेगी कि नरमी कितनी थी और पहले से क्या उम्मीद थी।
+
+**Scenario 2 — CPI ऊंचा, WPI नरम:** उपभोक्ता स्तर पर महंगाई का दबाव बना रह सकता है, जबकि थोक लागत में कुछ राहत दिख सकती है। RBI के inflation assessment में CPI महत्वपूर्ण रहेगा।
+
+**Scenario 3 — CPI और WPI दोनों ऊंचे:** rate outlook और corporate input costs को लेकर सावधानी बढ़ सकती है। लेकिन बाजार की दिशा फिर भी global cues, earnings और valuation से प्रभावित होगी।
+
+ये केवल समझने के लिए scenario हैं, forecast नहीं। वास्तविक आंकड़े जारी होने के बाद ही निष्कर्ष निकाला जाना चाहिए।
+
+## 11 दिसंबर को Nifty और बाजार की breadth क्या बता रही थी?
+
+NSE के 11 दिसंबर 2026 के market snapshot के अनुसार Nifty 50 25,921.80 पर बंद हुआ, यानी दिन में 202.35 अंक या 0.79% ऊपर। दिन का Open 25,590.35, High 25,953.90 और Low 25,549.90 था।
+
+लेकिन उसी दिन NSE market statistics में 1,624 advances के मुकाबले 2,001 declines और 121 unchanged shares दर्ज हुए। यानी headline index ऊपर बंद हुआ, जबकि traded stocks में गिरने वालों की संख्या बढ़ने वालों से अधिक थी।
+
+यह market breadth की अहम सीख है: सिर्फ Nifty की हरी closing से पूरे बाजार में समान मजबूती साबित नहीं होती।
+
+## Traders को 14 दिसंबर के डेटा से पहले क्या तैयारी रखनी चाहिए?
+
+1. CPI और WPI की official release को अलग-अलग पढ़ें; दोनों एक ही चीज नहीं मापते।
+2. नया आंकड़ा पिछले महीने और पिछले साल की समान अवधि से तुलना करके समझें।
+3. CPI में food inflation और rural-urban difference पर नजर रखें।
+4. WPI में Fuel & Power, Primary Articles और Manufactured Products की दिशा देखें।
+5. डेटा के बाद Nifty के साथ market breadth, Bank Nifty, रुपये और bond yields भी देखें।
+6. केवल headline देखकर leveraged Futures & Options position लेने से बचें; volatility और gap risk को समझें।
+
+## Real HD Chart 1 — Nifty 50 Daily OHLC Candlesticks (7–11 दिसंबर 2026)
+
+![Nifty 50 के 7 से 11 दिसंबर 2026 तक के Daily OHLC Candlesticks](/nifty50-candlestick-7-11-dec-2026.png)
+
+**Chart note:** यह 7–11 दिसंबर 2026 के Nifty 50 के प्रकाशित daily Open, High, Low और Close आंकड़ों से बनाया गया वास्तविक OHLC chart है। इसमें कोई काल्पनिक candle या अनुमानित price नहीं है।
+
+## Real Data Chart 2 — CPI, Food CPI और WPI (Sep–Oct 2026)
+
+![भारत में Retail CPI, Food CPI और Wholesale WPI: सितंबर और अक्टूबर 2026 की तुलना](/india-cpi-wpi-inflation-sep-oct-2026-chart.png)
+
+**Chart note:** आंकड़े MoSPI/PIB के अक्टूबर 2026 CPI release और Ministry of Commerce & Industry/PIB के अक्टूबर 2026 WPI release से लिए गए हैं। September CPI final, October CPI provisional; September और October WPI provisional हैं।
+
+## निष्कर्ष: सोमवार का डेटा बाजार की उम्मीदें बदल सकता है, लेकिन दिशा पहले से तय नहीं
+
+14 दिसंबर 2026 को जारी होने वाले November CPI और WPI आंकड़े भारतीय बाजार के लिए महत्वपूर्ण होंगे। अभी तक उपलब्ध अक्टूबर के आंकड़ों में Retail CPI 6.09%, Food CPI 8.94% और WPI inflation 12.29% थी।
+
+इनकी तुलना सितंबर से करने पर consumer और wholesale price pressure दोनों में बढ़ोतरी दिखाई देती है, हालांकि WPI के कुछ components में अलग-अलग रुझान भी रहे।
+
+ट्रेडर्स के लिए सबसे बेहतर तरीका है कि वे release के बाद actual number, previous reading, revision और market expectations को साथ देखें। Inflation data एक महत्वपूर्ण संकेत है, लेकिन अकेला संकेत नहीं।
+
+**स्रोत:** MoSPI/PIB October 2026 CPI release (12 Nov 2026), Ministry of Commerce & Industry/PIB October 2026 WPI release (16 Nov 2026), NSE market snapshot (11 Dec 2026), Yahoo Finance और Investing.com historical OHLC।
+
+**Disclaimer:** यह लेख केवल सामान्य शिक्षा और जानकारी के लिए है। यह निवेश या ट्रेडिंग सलाह नहीं है। CPI/WPI के नतीजों के आधार पर किसी शेयर या इंडेक्स की दिशा निश्चित नहीं की जा सकती। Futures & Options में नुकसान का जोखिम अधिक हो सकता है। किसी भी निर्णय से पहले स्वतंत्र जांच करें और आवश्यकता होने पर SEBI-registered Investment Adviser से सलाह लें।
+
+## आगे पढ़ें
+
+- [US Fed Rate Hike का भारतीय बाजार पर असर](/post/us-fed-rate-hike-impact-indian-stock-market-december-2026)
+- [SEBI के नए F&O Rules: 7 दिसंबर से क्या बदला](/post/sebi-new-fo-trading-rules-cas-vwap-expiry-december-2026)
+- [Nifty नवंबर 2026: छह साल की सबसे बड़ी मासिक तेजी](/post/nifty-november-2026-rally-gdp-fii-rbi-analysis)
+
+## अक्सर पूछे जाने वाले सवाल
+
+**1. नवंबर 2026 का CPI डेटा कब आएगा?**
+MoSPI के कार्यक्रम के अनुसार 14 दिसंबर 2026 को।
+
+**2. नवंबर 2026 का WPI डेटा कब जारी होगा?**
+Office of Economic Adviser के अनुसार 14 दिसंबर 2026 को।
+
+**3. अक्टूबर 2026 में Retail Inflation कितनी थी?**
+6.09% (provisional)।
+
+**4. अक्टूबर 2026 में Food Inflation कितनी रही?**
+8.94% (provisional)।
+
+**5. अक्टूबर 2026 में WPI Inflation कितनी थी?**
+12.29% (provisional)।
+
+**6. क्या महंगाई बढ़ने पर Nifty जरूर गिरता है?**
+नहीं। बाजार की प्रतिक्रिया actual data, expectations, RBI outlook, global markets और company earnings पर निर्भर करती है।`,
+    author: "HoshiyarStock",
+    date: "2026-12-13",
+    readTime: 10,
+    cover: "/india-cpi-wpi-inflation-november-2026-thumbnail.jpg",
+  },
+  {
     id: "p34",
     slug: "us-fed-rate-hike-impact-indian-stock-market-december-2026",
     title: "US Fed ने बढ़ाया ब्याज, भारतीय शेयर बाजार में गिरावट! Nifty और IT Stocks पर क्या पड़ा असर?",
